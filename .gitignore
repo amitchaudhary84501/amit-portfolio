@@ -1,0 +1,27 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local-only design references and QA/browser artifacts
+/design-source/
+/.qa-chrome/
+/.capture*-chrome/
+/.case*-chrome/
+/qa-*.png
+*.log
