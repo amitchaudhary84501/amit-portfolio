@@ -26,7 +26,7 @@ A responsive React portfolio featuring my development work, technical skills and
 - Actual screenshots from local previews and authorized QA environments
 - Qualitative technical skill indicators
 - Contact form with validation, spam protection and email delivery via FormSubmit
-- Direct links to professional profiles
+- Direct links to professional profiles and a downloadable PDF resume
 - Reduced-motion support and keyboard focus indicators
 
 ## Getting started
