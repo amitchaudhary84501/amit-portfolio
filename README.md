@@ -10,7 +10,7 @@ A responsive React portfolio featuring my development work, technical skills and
 | --- | --- |
 | **Workforce HRMS** | Android and ASP.NET Core HR management workflows, role-based access, SQL Server and API integration |
 | **SikarwarMart** | Native Android e-commerce experience, REST API integration, catalog, wishlist, cart and checkout workflows |
-| **Personal Developer Portfolio** | Responsive React interface, design, case studies and contact preview |
+| **Personal Developer Portfolio** | Responsive React interface, design, case studies and email contact form |
 
 ## Tech stack
 
@@ -25,7 +25,7 @@ A responsive React portfolio featuring my development work, technical skills and
 - Independent project case-study routes, using hash navigation
 - Actual screenshots from local previews and authorized QA environments
 - Qualitative technical skill indicators
-- Contact form preview with validation (it does not send a message)
+- Contact form with validation, spam protection and email delivery via FormSubmit
 - Direct links to professional profiles
 - Reduced-motion support and keyboard focus indicators
 
